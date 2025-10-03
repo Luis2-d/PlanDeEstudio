@@ -313,4 +313,92 @@ body {
   font-weight: 500;
 }
 
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+  .header p {
+    font-size: 1rem;
+  }
+  .nav-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+  .section {
+    padding: 40px 15px;
+    border-radius: 10px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .card {
+    padding: 18px;
+  }
+  .objective, .plan {
+    padding: 18px;
+  }
+  .btn {
+    padding: 12px 20px;
+    font-size: 0.95rem;
+  }
+  .contact {
+    padding: 50px 15px;
+  }
+}
+
+/* Tablets (481px - 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .header h1 {
+    font-size: 2.3rem;
+  }
+  .header p {
+    font-size: 1.1rem;
+  }
+  .nav-links {
+    gap: 18px;
+  }
+  .section {
+    padding: 50px 20px;
+    border-radius: 12px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .card {
+    padding: 20px;
+  }
+  .objective, .plan {
+    padding: 20px;
+  }
+  .btn {
+    padding: 13px 24px;
+    font-size: 1rem;
+  }
+  .contact {
+    padding: 60px 20px;
+  }
+}
+
+/* PC / Desktop (> 768px) */
+@media (min-width: 769px) {
+  .header h1 {
+    font-size: 2.8rem;
+  }
+  .header p {
+    font-size: 1.2rem;
+  }
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .section {
+    padding: 70px 20px;
+  }
+}
 
